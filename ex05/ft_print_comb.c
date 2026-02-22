@@ -6,14 +6,14 @@
 /*   By: ganselmo <ganselmo@student.42.rio>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/31 13:28:15 by ganselmo          #+#    #+#             */
-/*   Updated: 2026/01/31 15:52:12 by ganselmo         ###   ########.fr       */
+/*   Updated: 2026/02/18 14:06:06 by ganselmo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
 
 void	ft_print_comb(void)
-
+{
 	char	d1;
 	char	d2;
 	char	d3;
