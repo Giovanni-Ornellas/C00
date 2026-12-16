@@ -1,5 +1,7 @@
 *This project has been created as part of the 42 curriculum by ganselmo.*
 
+<picture><img src="assets/C00_new.jpeg" alt="C00 — Piscina 42 · Low-level C fundamentals" width="100%"></picture>
+
 # C00
 
 First module of the 42 C Piscine: small C functions that print characters, numbers and combinations using only `write`.
