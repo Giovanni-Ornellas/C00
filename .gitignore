@@ -1,0 +1,9 @@
+# Enunciado e anexos da 42 ficam fora do Git (estrutura do Cosmos Formativo).
+Material/
+.claude/
+
+# Na pasta de entrega só vão os fontes: qualquer outro arquivo (executável,
+# objeto, a.out) pode reprovar o exercício na correção automática.
+ex*/*
+!ex*/*.c
+!ex*/*.h
